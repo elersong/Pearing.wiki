@@ -1,1 +1,1 @@
-Expert level UI design ![Yar](https://imgur.com/a/dbzresA)
+Expert level UI design ![](https://imgur.com/a/dbzresA)
